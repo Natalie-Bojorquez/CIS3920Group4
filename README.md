@@ -14,4 +14,3 @@ We're using a repo from out Professor to determine if someone is going to change
 
 - Michelle White
 - Natalie Bojorquez
-- Isfar Hayat 
